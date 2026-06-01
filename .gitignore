@@ -1,0 +1,5 @@
+data/*.xpt
+outputs/*_derived.csv
+__pycache__/
+*.pyc
+.DS_Store
